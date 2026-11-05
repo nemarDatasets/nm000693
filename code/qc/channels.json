@@ -1,0 +1,118 @@
+{
+ "id": "figshare_34810179",
+ "qc_version": "qc-1",
+ "n_recordings": 170,
+ "n_read": 170,
+ "channels_per_recording": {
+  "42": 170
+ },
+ "n_subjects": 57,
+ "recordings_per_subject": {
+  "2": 1,
+  "3": 56
+ },
+ "channels_per_subject_max": {
+  "42": 57
+ },
+ "sources_used": {
+  "10": 170
+ },
+ "detectors_used": {
+  "8": 170
+ },
+ "sd_pairs": {
+  "21": 170
+ },
+ "wavelengths": {
+  "762,842": 158,
+  "760,850": 12
+ },
+ "channel_types_total": {
+  "raw": 7140
+ },
+ "channel_type_sets": {
+  "raw:42": 170
+ },
+ "short_pairs": {
+  "21": 31,
+  "0": 139
+ },
+ "short_how": {
+  "3D distance < 15 mm": 170
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-302/nirs/sub-302_task-2B_nirs.snirf",
+   "subject": "302",
+   "why": [
+    "pct_channels_flat_gt50=26.19%"
+   ]
+  },
+  {
+   "file": "sub-302/nirs/sub-302_task-3B_nirs.snirf",
+   "subject": "302",
+   "why": [
+    "pct_channels_flat_gt50=21.43%"
+   ]
+  },
+  {
+   "file": "sub-308/nirs/sub-308_task-2B_nirs.snirf",
+   "subject": "308",
+   "why": [
+    "pct_channels_flat_gt50=28.57%"
+   ]
+  },
+  {
+   "file": "sub-309/nirs/sub-309_task-3B_nirs.snirf",
+   "subject": "309",
+   "why": [
+    "signal SD outlier (z=-3.51)"
+   ]
+  },
+  {
+   "file": "sub-350/nirs/sub-350_task-1B_nirs.snirf",
+   "subject": "350",
+   "why": [
+    "signal SD outlier (z=-3.71)",
+    "pct_channels_flat_gt50=26.19%"
+   ]
+  },
+  {
+   "file": "sub-350/nirs/sub-350_task-2B_nirs.snirf",
+   "subject": "350",
+   "why": [
+    "signal SD outlier (z=-4.19)",
+    "pct_channels_flat_gt50=35.71%"
+   ]
+  },
+  {
+   "file": "sub-350/nirs/sub-350_task-3B_nirs.snirf",
+   "subject": "350",
+   "why": [
+    "pct_channels_flat_gt50=23.81%"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 7,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 7140,
+  "pct_channels_flat_gt50": 2.969,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": 0.995572,
+  "cardiac_frac_median_of_recordings": 0.123086,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [
+  "wavelength sets vary: {\"762,842\": 158, \"760,850\": 12}"
+ ],
+ "layout_verdict": "VARIES",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

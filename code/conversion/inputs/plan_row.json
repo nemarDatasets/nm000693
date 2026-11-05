@@ -1,0 +1,18 @@
+{
+ "id": "figshare_34810179",
+ "cid": "figshare:34810179",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "13.6",
+ "participants": "57",
+ "format": "snirf",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.87",
+ "n_files": "171",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/34810179",
+ "title": "fNIRS data (.snirfs)"
+}

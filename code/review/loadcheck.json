@@ -1,0 +1,4271 @@
+{
+ "id": "figshare_34810179",
+ "n_files": 170,
+ "checked": 170,
+ "files": [
+  {
+   "file": "sub-301/nirs/sub-301_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7430,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07353206699562799
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-301/nirs/sub-301_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7290,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07370753219346635
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-301/nirs/sub-301_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7322,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05007931661759407
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-302/nirs/sub-302_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7083,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03227232904542576
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-302/nirs/sub-302_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 6981,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.032577500268316316
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-302/nirs/sub-302_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7435,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03138731525375143
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-303/nirs/sub-303_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6954,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1649016779333168
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-303/nirs/sub-303_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7017,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13475029188238327
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-303/nirs/sub-303_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7123,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15510546429614316
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-304/nirs/sub-304_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7011,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17527753361797602
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-304/nirs/sub-304_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7265,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1786650796347924
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-304/nirs/sub-304_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7124,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17373649361484692
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-305/nirs/sub-305_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7095,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10412591076292059
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-305/nirs/sub-305_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7089,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11239615322065699
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-305/nirs/sub-305_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7220,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1316374680648298
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-306/nirs/sub-306_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6795,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01701353928370191
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-306/nirs/sub-306_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 50.00000000000001,
+   "n_times": 13561,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.017257677367219067
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-306/nirs/sub-306_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7016,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.018875116249967037
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-307/nirs/sub-307_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 6997,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21591941595860492
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-307/nirs/sub-307_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7040,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09724421594489781
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-307/nirs/sub-307_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7150,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2249601627438073
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-308/nirs/sub-308_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6806,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.039108257581736076
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-308/nirs/sub-308_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 6861,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03868100160619069
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-308/nirs/sub-308_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7050,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03375243065802407
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-309/nirs/sub-309_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7476,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.018302908666676453
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-309/nirs/sub-309_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7502,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.019271835351891527
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-309/nirs/sub-309_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7111,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.020690903135146103
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-310/nirs/sub-310_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 50.0,
+   "n_times": 13874,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11601252034230787
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-310/nirs/sub-310_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6952,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06999204230156984
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-310/nirs/sub-310_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6971,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10113520701715467
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-311/nirs/sub-311_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6724,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07296748497633113
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-311/nirs/sub-311_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6940,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08180234268816461
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-311/nirs/sub-311_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 6914,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08273310233306715
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-312/nirs/sub-312_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 50.0,
+   "n_times": 13631,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19924916721719488
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-312/nirs/sub-312_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6780,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19760126413974827
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-312/nirs/sub-312_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6759,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17692565555221235
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-315/nirs/sub-315_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 6786,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18240345411609657
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-315/nirs/sub-315_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 24.999999999999996,
+   "n_times": 6844,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1800002482643559
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-315/nirs/sub-315_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 6797,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18260944946041088
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-316/nirs/sub-316_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6868,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18266278943321843
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-316/nirs/sub-316_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6849,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1847838577353353
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-316/nirs/sub-316_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7039,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1892927344028006
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-317/nirs/sub-317_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6963,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17507923261437167
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-317/nirs/sub-317_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6906,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1717604323977139
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-317/nirs/sub-317_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 50.0,
+   "n_times": 14114,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18074021965881282
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-318/nirs/sub-318_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 6758,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06100461919328394
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-318/nirs/sub-318_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7350,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 9,
+   "annotations": 9,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0794830047602645
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-318/nirs/sub-318_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 6928,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0868377463186684
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-320/nirs/sub-320_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6828,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07270809333439858
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-320/nirs/sub-320_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7022,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07386776062793916
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-320/nirs/sub-320_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6792,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07296748497633113
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-321/nirs/sub-321_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6932,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3453900443835569
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-321/nirs/sub-321_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7021,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3421780686104181
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-321/nirs/sub-321_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7505,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3388365102409334
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-323/nirs/sub-323_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6877,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3798672085915199
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-323/nirs/sub-323_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7000,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.39981808302449684
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-323/nirs/sub-323_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6940,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.41044595276769785
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-325/nirs/sub-325_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7383,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2847898566958145
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-325/nirs/sub-325_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7396,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.28173050263894805
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-325/nirs/sub-325_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7261,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2841948098347328
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-326/nirs/sub-326_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6987,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2567825154772257
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-326/nirs/sub-326_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6975,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25683580688280516
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-326/nirs/sub-326_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7093,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23526740698137052
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-327/nirs/sub-327_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7105,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.194709644952658
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-327/nirs/sub-327_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6998,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18723294126000006
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-327/nirs/sub-327_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6859,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19087218507282455
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-328/nirs/sub-328_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7213,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.24394204657732194
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-328/nirs/sub-328_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7206,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23498511025753027
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-328/nirs/sub-328_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7205,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23049150552149628
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-329/nirs/sub-329_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7028,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19581600353364878
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-329/nirs/sub-329_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7434,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18156425086995143
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-329/nirs/sub-329_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7975,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17744430332500039
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-331/nirs/sub-331_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7398,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15636437460331692
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-331/nirs/sub-331_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7428,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14285267969756457
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-331/nirs/sub-331_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7307,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14668264631174802
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-332/nirs/sub-332_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 6928,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21047971131119267
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-332/nirs/sub-332_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6888,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21498088437312682
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-332/nirs/sub-332_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6884,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20152278265539314
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-333/nirs/sub-333_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6855,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.284324489643481
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-333/nirs/sub-333_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7842,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2784269104831878
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-333/nirs/sub-333_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6743,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2787015654405824
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-334/nirs/sub-334_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7053,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1831968472939461
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-334/nirs/sub-334_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7070,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1896131746771642
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-334/nirs/sub-334_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7111,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19488513820144232
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-335/nirs/sub-335_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6869,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1665037820681064
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-335/nirs/sub-335_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7060,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21136459129778543
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-335/nirs/sub-335_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6959,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18607320503908503
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-336/nirs/sub-336_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7040,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18008416339772113
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-336/nirs/sub-336_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6867,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08004758011413267
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-336/nirs/sub-336_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7175,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08114621506755279
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-337/nirs/sub-337_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6882,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2656324454559928
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-337/nirs/sub-337_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7013,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25211320457907926
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-338/nirs/sub-338_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7080,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21453087380292096
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-338/nirs/sub-338_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7401,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20935049601600414
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-338/nirs/sub-338_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 50.0,
+   "n_times": 14704,
+   "sidecar_sfreq": 50.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21818540829177002
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-339/nirs/sub-339_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7041,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18193042677360724
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-339/nirs/sub-339_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7127,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1214675131576804
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-339/nirs/sub-339_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6704,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.114990172027755
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-340/nirs/sub-340_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7307,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.224975477069138
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-340/nirs/sub-340_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6908,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23260477897553783
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-340/nirs/sub-340_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7194,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.22785941092021453
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-341/nirs/sub-341_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6857,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3169553013898978
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-341/nirs/sub-341_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6985,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2959898101231645
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-341/nirs/sub-341_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6937,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.30160516997743664
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-342/nirs/sub-342_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6993,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.340721029452697
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-342/nirs/sub-342_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7066,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3040541433735573
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-342/nirs/sub-342_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7026,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2544020916964632
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-343/nirs/sub-343_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6880,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1475905536518674
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-343/nirs/sub-343_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7002,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15660087272123663
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-343/nirs/sub-343_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7082,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15047446962888927
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-344/nirs/sub-344_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6908,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17852007074111254
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-344/nirs/sub-344_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6851,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12606804294517232
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-344/nirs/sub-344_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7141,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.16586297494184657
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-345/nirs/sub-345_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7022,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.29170212592331257
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-345/nirs/sub-345_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6937,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.27575665898701024
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-345/nirs/sub-345_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7356,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.279281430854972
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-346/nirs/sub-346_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6836,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.29936206497888296
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-346/nirs/sub-346_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7289,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3009488837465267
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-346/nirs/sub-346_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7635,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2849805035159301
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-347/nirs/sub-347_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7043,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14574423676074516
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-347/nirs/sub-347_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7002,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12631217053081054
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-347/nirs/sub-347_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6968,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14216606190780556
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-348/nirs/sub-348_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6842,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10801693499091855
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-348/nirs/sub-348_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7147,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10771173972803305
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-348/nirs/sub-348_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 24.999999999999996,
+   "n_times": 7619,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10861197341012874
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-349/nirs/sub-349_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 24.999999999999996,
+   "n_times": 7819,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05310055823615715
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-349/nirs/sub-349_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7392,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.057075462418921134
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-349/nirs/sub-349_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7276,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06424710790333403
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-350/nirs/sub-350_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6924,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.014396658990526879
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-350/nirs/sub-350_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7053,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.010101313315245991
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-350/nirs/sub-350_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7562,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.012985220690867032
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-351/nirs/sub-351_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7743,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14799493064869798
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-351/nirs/sub-351_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7677,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15864559177699955
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-351/nirs/sub-351_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7652,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1731108068381645
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-354/nirs/sub-354_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7349,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.35379006954076664
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-354/nirs/sub-354_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7937,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.34861743553547636
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-354/nirs/sub-354_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7708,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3499677648872162
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-355/nirs/sub-355_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7637,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20406327970962979
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-355/nirs/sub-355_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7039,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.24165332686971058
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-355/nirs/sub-355_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 8578,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.26968376171595226
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-356/nirs/sub-356_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7249,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.287895078981294
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-356/nirs/sub-356_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7256,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2898100090411179
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-356/nirs/sub-356_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7149,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2925720108607555
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-357/nirs/sub-357_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7288,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.34568767151921465
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-357/nirs/sub-357_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7165,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3617398377168191
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-357/nirs/sub-357_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7681,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3928295843662638
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-358/nirs/sub-358_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7572,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14552301387947097
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-358/nirs/sub-358_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7462,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1389922512236771
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-358/nirs/sub-358_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7383,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 9,
+   "annotations": 9,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13987728198343502
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-359/nirs/sub-359_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 24.999999999999996,
+   "n_times": 7630,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.34300220897642414
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-359/nirs/sub-359_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6998,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.34487146427963555
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-359/nirs/sub-359_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7015,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3432616060115866
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-361/nirs/sub-361_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7051,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1982116396881633
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-361/nirs/sub-361_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7020,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20288080666447955
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-361/nirs/sub-361_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7949,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20321655264528468
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-362/nirs/sub-362_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 24.999999999999996,
+   "n_times": 6844,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20733622459272652
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-362/nirs/sub-362_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 6842,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20283503632521793
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-362/nirs/sub-362_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7303,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20588665450019064
+   },
+   "wavelengths": [
+    762.0,
+    842.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-363/nirs/sub-363_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 8301,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10136410043219742
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-363/nirs/sub-363_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.000000000000004,
+   "n_times": 7422,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11950676421412915
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-363/nirs/sub-363_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7773,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11471549775564224
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-364/nirs/sub-364_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7735,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07730098435109163
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-364/nirs/sub-364_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7657,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08104702267472402
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-364/nirs/sub-364_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7201,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07395930228644315
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-365/nirs/sub-365_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 8265,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 9,
+   "annotations": 9,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10853573890710973
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-365/nirs/sub-365_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 9601,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 9,
+   "annotations": 9,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0410613855146211
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-365/nirs/sub-365_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 9350,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 9,
+   "annotations": 9,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03191373751903641
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-368/nirs/sub-368_task-1B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7899,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09048455189863497
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-368/nirs/sub-368_task-2B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7690,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0889587088342171
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-368/nirs/sub-368_task-3B_nirs.snirf",
+   "warnings": [],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 25.0,
+   "n_times": 7551,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08345026626951565
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 7140
+ },
+ "sfreqs": [
+  24.999999999999996,
+  25.0,
+  25.000000000000004,
+  50.0,
+  50.00000000000001
+ ],
+ "annotations_total": 1365,
+ "verdict": "LOAD_OK",
+ "seconds": 127.5
+}

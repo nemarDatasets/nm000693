@@ -1,4 +1,4 @@
-# fNIRS data (.snirfs): older and young adults, 1-, 2- and 3-back
+# fNIRS recordings (Gonzalez and Rakobowchuk 2026)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -59,3 +59,9 @@ Older adult and young adult data across 1, 2 and 3 Back
 - sub-337: the release file for 3-back holds the same signal as the 2-back file (a re-saved copy), so it is converted once and sub-337 has no 3-back recording.
 - sub-323: the 2-back and 3-back files store a different 2-D probe layout from the 1-back file; optodes.tsv shows the 1-back layout, and each SNIRF file keeps its own probe.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/figshare_34810179/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout VARIES, 7 outlier recordings.

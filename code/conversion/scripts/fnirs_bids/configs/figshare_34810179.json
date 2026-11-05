@@ -1,0 +1,17 @@
+{
+ "task_regex": "_(\\dB)\\.snirf$",
+ "subjects_expected": 57,
+ "subjects_evidence": "57 distinct P<code> prefixes in the 171 release files; the OSF content copy osf:jkhs8 has 29 OA + 28 YA codes",
+ "name": "fNIRS data (.snirfs): older and young adults, 1-, 2- and 3-back",
+ "participants_note": [
+  "The repository description states that the release holds older adult and young adult data. The figshare files carry no group; the OSF copy of the same recordings (osf:jkhs8) stores them in OA (older adult) and YA (young adult) folders.",
+  "OA folders: sub-321, 323, 325, 326, 327, 328, 329, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 351, 354, 355, 356, 357, 358, 359, 361, 362, 363, 365, 368 (29).",
+  "YA folders: sub-301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 315, 316, 317, 318, 320, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 364 (28)."
+ ],
+ "not_converted_note": "Task labels 1B, 2B and 3B are the 1-, 2- and 3-back conditions named in the source files (P<code>_1B/2B/3B.snirf); each subject has one recording per load.",
+ "events_note": "Durations are the marker lengths stored in the SNIRF stim data (5 s), not the lengths of the Rest and Nback blocks.",
+ "known_gaps": [
+  "sub-337: the release file for 3-back holds the same signal as the 2-back file (a re-saved copy), so it is converted once and sub-337 has no 3-back recording",
+  "sub-323: the 2-back and 3-back files store a different 2-D probe layout from the 1-back file; optodes.tsv shows the 1-back layout, and each SNIRF file keeps its own probe"
+ ]
+}

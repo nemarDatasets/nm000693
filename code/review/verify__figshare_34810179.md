@@ -1,0 +1,3 @@
+VERIFY: RESOLVED
+P1-1 RESOLVED (README level, as the review's config fix intended) config participants_note applied; bids/README lines 32-34 state the OA/YA design and list the 29 OA + 28 YA subjects (57, all BIDS labels); title line 1 names older and young adults. Line 31 ("The release has no per-subject demographic table") is true for the figshare files. Follow-up, not blocking: participants.tsv still holds only participant_id; a `group` column needs the review's NEEDS_CODE (config group_map; no group_map in the f39c2bb7ec code).
+Gate: STATE gated_ok (2026-11-05T02:50:09Z), GATE_OK, snapshot f39c2bb7ec.

@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS data (.snirfs): older and young adults, 1-, 2- and 3-back",
+  "Name": "fNIRS recordings (Gonzalez and Rakobowchuk 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
