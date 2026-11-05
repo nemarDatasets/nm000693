@@ -1,10 +1,40 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS recordings (Gonzalez and Rakobowchuk 2026)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from older and younger adults performing an n-back working memory task at three load levels (1-back, 2-back, 3-back). The dataset comprises 170 continuous-wave SNIRF recordings from 57 participants (29 older adults, 28 young adults), converted to BIDS-NIRS from the original figshare release. Data were acquired at 762 and 842 nm and include stimulus event markers for Rest and Nback blocks.",
+  "methods_description": "Continuous-wave fNIRS (raw intensity, SNIRF dataType 1) was recorded at wavelengths of 762 and 842 nm with a 2-D probe layout. Each participant completed one recording per n-back load (1B, 2B, 3B). Block markers of 5 s duration are stored as stimulus events. No filtering, resampling or rescaling was applied during BIDS conversion.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Claudia Gonzalez": {},
     "Mark Rakobowchuk": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "n-back"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "Aging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+    },
+    {
+      "term": "older adults"
+    },
+    {
+      "term": "young adults"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.34810179.v1",
@@ -22,48 +52,23 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS data (.snirfs): older and young adults, 1-, 2- and 3-back",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "761 MB (171 files)"
+    "1.56 GB (342 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from older and young adults performing 1-back, 2-back and 3-back working memory tasks. The release contains 170 continuous-wave SNIRF recordings from 57 participants (29 older adults, 28 young adults), at wavelengths of 762 and 842 nm. Data are organized in BIDS-NIRS format and include stimulus events for rest and n-back blocks.",
-  "methods_description": "Continuous-wave fNIRS recorded at 762 and 842 nm, stored as raw intensity in SNIRF format. Each participant completed one recording per n-back load (1-, 2- and 3-back), with 5 s stimulus markers for Rest and Nback blocks. Probe layouts are 2-D only.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "working memory"
-    },
-    {
-      "term": "n-back task"
-    },
-    {
-      "term": "aging"
-    },
-    {
-      "term": "older adults"
-    },
-    {
-      "term": "young adults"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    }
-  ],
-  "source_hash": "e62f2f7c07e038a7fd1fb5c64409a1d332116c933f33a374326d553236281703"
+  "source_hash": "c0d14916db438e3d9ba253904f19cbd30f9f7eb8e79f85368b6bbba3cf77deb7"
 }
