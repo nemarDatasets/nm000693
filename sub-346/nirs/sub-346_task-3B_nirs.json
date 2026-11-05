@@ -1,0 +1,9 @@
+{
+  "TaskName": "3B",
+  "SamplingFrequency": 25.0,
+  "NIRSChannelCount": 42,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 305.4,
+  "RecordingType": "continuous"
+}

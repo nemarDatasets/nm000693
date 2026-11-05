@@ -1,0 +1,61 @@
+# fNIRS data (.snirfs): older and young adults, 1-, 2- and 3-back
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Older adult and young adult data across 1, 2 and 3 Back
+
+## Source
+
+- Repository: figshare (figshare:34810179)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.34810179.v1
+- URL: https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179
+- Creators (repository metadata): Claudia Gonzalez; Mark Rakobowchuk
+- Publication year: 2026
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+## Contents of this copy
+
+- Recordings converted: 170 of 170 selected (snirf files in the release); subjects: 57; total duration: 13.595 h.
+- fNIRS recording files found by the census, by format: {'snirf': 171, 'listing_copies': 1}. Only the snirf files were converted.
+- 1 files hold the same data as another file (same signal fingerprint) and were converted once.
+- Task labels 1B, 2B and 3B are the 1-, 2- and 3-back conditions named in the source files (P<code>_1B/2B/3B.snirf); each subject has one recording per load.
+- Tasks (BIDS task labels): 1B, 2B, 3B.
+- Wavelengths (census, nm): 762; 842.
+- Signal type (census): raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 7140}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 57 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
+- The repository description states that the release holds older adult and young adult data. The figshare files carry no group; the OSF copy of the same recordings (osf:jkhs8) stores them in OA (older adult) and YA (young adult) folders.
+- OA folders: sub-321, 323, 325, 326, 327, 328, 329, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 351, 354, 355, 356, 357, 358, 359, 361, 362, 363, 365, 368 (29).
+- YA folders: sub-301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 315, 316, 317, 318, 320, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 364 (28).
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 170 of 170 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
+- Census position class: (c) 2D layout only.
+
+## Events
+
+- 1365 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- 1356 stimulus rows repeat another row exactly (the source files carry duplicate stim groups, as Homer3 exports do); each event is listed once in events.tsv. The SNIRF files keep the source stim groups.
+- Durations are the marker lengths stored in the SNIRF stim data (5 s), not the lengths of the Rest and Nback blocks.
+- Condition labels found by the census: Nback; Rest.
+
+## Known gaps
+
+- no associated paper identified.
+- sub-337: the release file for 3-back holds the same signal as the 2-back file (a re-saved copy), so it is converted once and sub-337 has no 3-back recording.
+- sub-323: the 2-back and 3-back files store a different 2-D probe layout from the 1-back file; optodes.tsv shows the 1-back layout, and each SNIRF file keeps its own probe.
+
