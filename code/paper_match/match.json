@@ -1,0 +1,107 @@
+{
+ "nm": "nm000693",
+ "written_utc": "2026-11-08T16:57:59Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000693",
+  "branch": "main",
+  "sha": "8b908c380976d370147fdd72b17d87be7c380cdd",
+  "commit_date": "2026-11-05T14:39:19+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:37:00Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.6084/m9.figshare.34810179.v1",
+  "title": "fNIRS data (.snirfs)",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.34810179.v1",
+  "indexed_text": "text/nm000693__9.txt",
+  "kind": "repository-record",
+  "first_author": "Claudia Gonzalez",
+  "year": 2026,
+  "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "plain_text": "text/nm000693.txt",
+  "meta": "text/nm000693.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "figshare record 'fNIRS data (.snirfs)' of this release",
+    "deposit": "ReferencesAndLinks doi:10.6084/m9.figshare.34810179.v1",
+    "quote": "Older adult and young adult data across 1, 2 and 3 Back tasks",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.34810179.v1 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.34810179.v1; record > description (Abstract), paragraph 4 of text/nm000693__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "not stated in the record",
+    "deposit": "57 sub-* folders, 170 recordings"
+   },
+   {
+    "what": "task",
+    "paper": "1-, 2- and 3-back tasks",
+    "deposit": "TaskName 1B (57), 2B (57), 3B (56)",
+    "quote": "Older adult and young adult data across 1, 2 and 3 Back tasks",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.34810179.v1 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.34810179.v1; record > description (Abstract), paragraph 4 of text/nm000693__9.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "not stated in the record",
+    "deposit": "10 src, 8 det, 21 pairs, 25 Hz (5 files 50 Hz), 762/842 and 760/850 nm"
+   },
+   {
+    "what": "authors",
+    "paper": "Claudia Gonzalez; Mark Rakobowchuk (figshare creators)",
+    "deposit": "Authors: Claudia Gonzalez; Mark Rakobowchuk"
+   },
+   {
+    "what": "dates",
+    "paper": "figshare 2026",
+    "deposit": "Name 'Gonzalez and Rakobowchuk 2026'"
+   }
+  ],
+  "note": "repository record only"
+ },
+ "fields": [
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "older adults",
+     "adults (young)"
+    ],
+    "quote": "Older adult and young adult data across 1, 2 and 3 Back tasks",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.34810179.v1 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.34810179.v1; record > description (Abstract), paragraph 4 of text/nm000693__9.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "fNIRS recordings (Gonzalez and Rakobowchuk 2026)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

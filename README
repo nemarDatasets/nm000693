@@ -65,3 +65,14 @@ Older adult and young adult data across 1, 2 and 3 Back
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout VARIES, 7 outlier recordings.
+
+## Paper and verification
+
+- Repository record: Claudia Gonzalez (first author) (2026). fNIRS data (.snirfs). https://doi.org/10.6084/m9.figshare.34810179.v1
+- Association with this dataset: no-paper (data statement: figshare record 'fNIRS data (.snirfs)' of this release / deposit ReferencesAndLinks doi:10.6084/m9.figshare.34810179.v1; N: not stated in the record / deposit 57 sub-* folders, 170 recordings; task: 1-, 2- and 3-back tasks / deposit TaskName 1B (57), 2B (57), 3B (56); device: not stated in the record / deposit 10 src, 8 det, 21 pairs, 25 Hz (5 files 50 Hz), 762/842 and 760/850 nm; authors: Claudia Gonzalez; Mark Rakobowchuk (figshare creators) / deposit Authors: Claudia Gonzalez; Mark Rakobowchuk).
+- Checked against this deposit at commit 8b908c380976 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.34810179.v1.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Agrees (0): none of the checked facts.
+- Filled in from the repository record (0): no BIDS metadata field.
+- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (1): participants.population (older adults, adults (young)).
+- Disagrees (0): nothing.
