@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS recordings (Gonzalez and Rakobowchuk 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from older and younger adults performing an n-back working memory task at three load levels (1-back, 2-back, 3-back). The dataset comprises 170 continuous-wave SNIRF recordings from 57 participants (29 older adults, 28 young adults), converted to BIDS-NIRS from the original figshare release. Data were acquired at 762 and 842 nm and include stimulus event markers for Rest and Nback blocks.",
-  "methods_description": "Continuous-wave fNIRS (raw intensity, SNIRF dataType 1) was recorded at wavelengths of 762 and 842 nm with a 2-D probe layout. Each participant completed one recording per n-back load (1B, 2B, 3B). Block markers of 5 s duration are stored as stimulus events. No filtering, resampling or rescaling was applied during BIDS conversion.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from older and young adults performing 1-, 2- and 3-back working memory tasks. The dataset contains 170 continuous-wave SNIRF recordings from 57 participants, converted to BIDS-NIRS, with wavelengths of 762 and 842 nm and alternating Rest and N-back blocks. A 3-back recording for one participant was added from a companion release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 25 Hz (a few files at 50 Hz) with 10 sources and 8 detectors forming 21 source-detector pairs (42 channels) at 762/842 nm. Each participant performed 1-back, 2-back and 3-back tasks with Rest and Nback blocks. Files were converted to BIDS-NIRS with signals left unfiltered and unaltered.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,10 +15,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "n-back"
+      "term": "n-back task"
     },
     {
       "term": "working memory"
@@ -33,6 +30,9 @@
     },
     {
       "term": "young adults"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -70,5 +70,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "c0d14916db438e3d9ba253904f19cbd30f9f7eb8e79f85368b6bbba3cf77deb7"
+  "source_hash": "aa4b2fc4188a64771e450f325e8039fd0346ff817bb345cfff3875268fc1d71b"
 }
