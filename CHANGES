@@ -1,3 +1,5 @@
+1.0.3
+  - Added participant sub-337 task-3B recording (sub-337/nirs/sub-337_task-3B_nirs.snirf and sidecars): recovered from the companion release (figshare:34811295 raw.mat object 155), completing the 3-back task for all 57 participants.
 1.0.2
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 8b908c380976; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.6084_m9.figshare.34810179.v1.txt, LICENSE.txt (CC-BY).

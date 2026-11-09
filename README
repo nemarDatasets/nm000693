@@ -76,3 +76,7 @@ Older adult and young adult data across 1, 2 and 3 Back
 - Filled in from the repository record (0): no BIDS metadata field.
 - Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (1): participants.population (older adults, adults (young)).
 - Disagrees (0): nothing.
+
+## Tier 2 enrichment: sub-337 3-back recording
+
+The companion data release by the same authors (figshare:34811295, raw.mat, object 155) provides the 3-back recording for participant P337. In the original figshare:34810179 release, the file P337_3B.snirf was numerically identical to P337_2B.snirf (a duplicate export), leaving sub-337 without a distinct 3-back recording in the initial BIDS conversion. Object 155 from raw.mat preserves the same 42 channels, 25 Hz sampling rate, 7013 time points (280.48 s duration), and 4 Nback blocks as recorded, completing the 3-back task for sub-337.

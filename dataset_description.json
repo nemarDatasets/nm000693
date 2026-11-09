@@ -17,6 +17,11 @@
       "Version": "f39c2bb7ec",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    },
+    {
+      "Name": "Track 1 enrichment (lane track1_1109)",
+      "Version": "1.0.2",
+      "Description": "Added participant sub-337 task-3B recording from companion release figshare:34811295 raw.mat object 155"
     }
   ],
   "SourceDatasets": [
