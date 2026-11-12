@@ -1,3 +1,6 @@
+1.0.4
+  - README Known issues: the stored 2-D layout positions give source-detector distances far below head scale, so a Beer-Lambert conversion from them inflates HbO/HbR (observed scale stated; positions, units and signals unchanged).
+
 1.0.3
   - Added participant sub-337 task-3B recording (sub-337/nirs/sub-337_task-3B_nirs.snirf and sidecars): recovered from the companion release (figshare:34811295 raw.mat object 155), completing the 3-back task for all 57 participants.
 1.0.2

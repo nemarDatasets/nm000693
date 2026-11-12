@@ -80,3 +80,7 @@ Older adult and young adult data across 1, 2 and 3 Back
 ## Tier 2 enrichment: sub-337 3-back recording
 
 The companion data release by the same authors (figshare:34811295, raw.mat, object 155) provides the 3-back recording for participant P337. In the original figshare:34810179 release, the file P337_3B.snirf was numerically identical to P337_2B.snirf (a duplicate export), leaving sub-337 without a distinct 3-back recording in the initial BIDS conversion. Object 155 from raw.mat preserves the same 42 channels, 25 Hz sampling rate, 7013 time points (280.48 s duration), and 4 Nback blocks as recorded, completing the 3-back task for sub-337.
+
+## Known issues
+
+- Source-detector distances (OmniNIRS deposit check, 2026-11-12): the optode positions in the SNIRF files are the flat 2-D probe layout of the source files (see Optode positions); with their LengthUnit (mm) they give a source-detector distance of 3 mm in 31 of the 171 recordings; the other 140 give 30 mm. A modified Beer-Lambert conversion that takes the distance from these positions scales HbO/HbR by the ratio of the true to the stored distance (about 10 for optodes 30 mm apart): with the stored distances (MNE-Python 1.13: optical_density, then beer_lambert_law with ppf 6; 0.01 Hz high-pass) the median per-channel HbO SD is 328 µM in those recordings, against 37.8 µM in the recordings with 30 mm. Use the source-detector distance of the release or paper instead. Positions, units and signals are kept as released.
