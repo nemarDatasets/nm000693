@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS recordings (Gonzalez and Rakobowchuk 2026)",
+  "Name": "fNIRS during 1-back, 2-back and 3-back working memory tasks in younger and older adults (Gonzalez and Rakobowchuk 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -15,7 +15,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "f39c2bb7ec",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000693/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     },
     {
