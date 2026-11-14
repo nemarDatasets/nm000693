@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS recordings (Gonzalez and Rakobowchuk 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from older and young adults performing 1-, 2- and 3-back working memory tasks. The dataset contains 170 continuous-wave SNIRF recordings from 57 participants, converted to BIDS-NIRS, with wavelengths of 762 and 842 nm and alternating Rest and N-back blocks. A 3-back recording for one participant was added from a companion release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 25 Hz (a few files at 50 Hz) with 10 sources and 8 detectors forming 21 source-detector pairs (42 channels) at 762/842 nm. Each participant performed 1-back, 2-back and 3-back tasks with Rest and Nback blocks. Files were converted to BIDS-NIRS with signals left unfiltered and unaltered.",
+  "title": "fNIRS during 1-back, 2-back and 3-back working memory tasks in younger and older adults (Gonzalez and Rakobowchuk 2026)",
+  "description": "Continuous-wave fNIRS recordings from 57 younger and older adults performing 1-back, 2-back and 3-back working memory tasks. The dataset contains 170 SNIRF recordings at two wavelengths (762 and 842 nm), with alternating Rest and Nback blocks marked as events. It is a BIDS-NIRS conversion of the public figshare release.",
+  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 762 and 842 nm, mostly at 25 Hz, using a probe of 10 sources and 8 detectors (21 source-detector pairs, 42 channels). Each participant completed one recording per working memory load (1-back, 2-back, 3-back), with Rest and Nback blocks marked as 5 s events. Signals were not filtered, resampled or rescaled during BIDS conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,24 +15,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "n-back task"
-    },
-    {
       "term": "working memory"
     },
     {
-      "term": "Aging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+      "term": "n-back task"
+    },
+    {
+      "term": "aging"
     },
     {
       "term": "older adults"
     },
     {
-      "term": "young adults"
-    },
-    {
-      "term": "SNIRF"
+      "term": "younger adults"
     }
   ],
   "related_identifiers": [
@@ -70,5 +65,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "aa4b2fc4188a64771e450f325e8039fd0346ff817bb345cfff3875268fc1d71b"
+  "source_hash": "1c9f597ab35dcb244f668d917b373d9cce1a1c91987ae884719a2edf2a7226dd"
 }
