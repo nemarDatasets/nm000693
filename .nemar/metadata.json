@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during 1-back, 2-back and 3-back working memory tasks in younger and older adults (Gonzalez and Rakobowchuk 2026)",
-  "description": "Continuous-wave fNIRS recordings from 57 younger and older adults performing 1-back, 2-back and 3-back working memory tasks. The dataset contains 170 SNIRF recordings at two wavelengths (762 and 842 nm), with alternating Rest and Nback blocks marked as events. It is a BIDS-NIRS conversion of the public figshare release.",
-  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 762 and 842 nm, mostly at 25 Hz, using a probe of 10 sources and 8 detectors (21 source-detector pairs, 42 channels). Each participant completed one recording per working memory load (1-back, 2-back, 3-back), with Rest and Nback blocks marked as 5 s events. Signals were not filtered, resampled or rescaled during BIDS conversion.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 57 younger and older adults performing 1-back, 2-back and 3-back working memory tasks. It comprises 170 continuous-wave SNIRF recordings (762 and 842 nm) with alternating Rest and N-back blocks, converted to BIDS-NIRS from a public figshare release. The data allow study of working memory load effects on prefrontal hemodynamics across age groups.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 25 Hz (some files 50 Hz) with 10 sources and 8 detectors forming 21 source-detector pairs (42 channels) at 762/842 nm. Each participant completed one recording per load (1-, 2-, 3-back), with Rest and Nback blocks marked by 5 s stimulus markers. Optode positions are a flat 2-D layout.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -65,5 +65,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "1c9f597ab35dcb244f668d917b373d9cce1a1c91987ae884719a2edf2a7226dd"
+  "source_hash": "ff59b2a45b09f39f5f5f556b9fdba7d27dbdcc6b4faafe4e4b22422a10c1d5d2"
 }
