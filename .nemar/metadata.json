@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during 1-back, 2-back and 3-back working memory tasks in younger and older adults (Gonzalez and Rakobowchuk 2026)",
-  "description": "This dataset contains continuous-wave fNIRS recordings from younger and older adults performing 1-back, 2-back and 3-back working memory tasks. It comprises 170 SNIRF recordings from 57 participants (29 older adults, 28 younger adults), acquired at 762 and 842 nm and organised in BIDS-NIRS. Each participant has one recording per memory load, with Rest and Nback blocks marked as events.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 10 sources and 8 detectors (42 channels) at 762/842 nm, sampled at 25 Hz (a few files at 50 Hz), during blocked 1-, 2- and 3-back tasks alternating with rest. Probe layouts are flat 2-D. The SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from younger and older adults performing 1-back, 2-back and 3-back working memory tasks. It includes 57 participants and 170 SNIRF recordings in BIDS-NIRS format, with Rest and N-back block events. Data were acquired at 762 and 842 nm with a 2-D probe layout, and the release is a BIDS conversion of a public figshare deposit.",
+  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 25 Hz (a few files at 50 Hz) with 10 sources and 8 detectors, 42 channels, at wavelengths of 762 and 842 nm. Participants completed 1-back, 2-back and 3-back tasks with alternating Rest and N-back blocks. SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,9 +21,7 @@
       "term": "n-back task"
     },
     {
-      "term": "Aging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+      "term": "aging"
     },
     {
       "term": "older adults"
@@ -70,5 +68,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "da728c60a740fcde5c2f16e8765d44329b0945707b81f5561d448fe4f7e4280a"
+  "source_hash": "103f6a3a69bb4b3b165e1bee2b38e3c1a36bd1249318adae9918c6c76619cb64"
 }
