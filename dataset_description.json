@@ -30,5 +30,6 @@
       "URL": "https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "Version": "1.0.8"
 }
