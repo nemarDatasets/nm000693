@@ -1,3 +1,7 @@
+1.0.7
+  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
+  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+
 1.0.6
   - Name changed to "fNIRS during 1-back, 2-back and 3-back working memory tasks in younger and older adults (Gonzalez and Rakobowchuk 2026)" (was "fNIRS recordings (Gonzalez and Rakobowchuk 2026)"); README title updated to match
   - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
