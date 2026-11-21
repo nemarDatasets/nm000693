@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS during 1-back, 2-back and 3-back working memory tasks in younger and older adults (Gonzalez and Rakobowchuk 2026)",
+  "Name": "fNIRS data (.snirfs): older and young adults, 1-, 2- and 3-back",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
