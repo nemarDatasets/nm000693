@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS data (.snirfs): older and young adults, 1-, 2- and 3-back",
-  "description": "Continuous-wave fNIRS recordings from younger and older adults performing 1-back, 2-back and 3-back working memory tasks. The dataset contains 170 SNIRF recordings from 57 participants, acquired at 762 and 842 nm and converted to BIDS-NIRS, with one recording per load level for each participant. Participants fall into older-adult and young-adult groups, and each recording contains alternating Rest and N-back blocks.",
-  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 762 and 842 nm, mostly at 25 Hz, with 10 sources and 8 detectors forming 21 source-detector pairs (42 channels) on a 2-D probe layout. Participants completed 1-back, 2-back and 3-back tasks with alternating Rest and N-back blocks. Files were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "Continuous-wave fNIRS recordings from 57 younger and older adults performing 1-back, 2-back and 3-back working memory tasks. The dataset comprises 170 SNIRF recordings (762 and 842 nm wavelengths) with Nback and Rest blocks, converted to BIDS-NIRS from the original figshare release. It supports studies of load-dependent prefrontal hemodynamic responses in aging.",
+  "methods_description": "fNIRS was recorded with 10 sources and 8 detectors (42 channels) at 25 Hz (a few files at 50 Hz), using raw CW intensity at 762 and 842 nm. Each participant performed 1-back, 2-back and 3-back tasks with alternating Nback and Rest blocks. Participants gave written consent and the study was approved by the Thompson Rivers University research ethics board.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,10 +27,9 @@
       "term": "older adults"
     },
     {
-      "term": "young adults"
-    },
-    {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -48,6 +47,16 @@
       "identifier": "https://nemar.org/dataset/nm000693",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3389/fnagi.2026.1981896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.c.8798331.v1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -69,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d2aefbbe7ead3584056ed14ab38e2e780bab2c3202a7cb4fc050f90fd1170469"
+  "source_hash": "d49d6b1a5beda5b750704d42e1c25a1aff576d98d9107cf59aba32e0c69153fb"
 }
