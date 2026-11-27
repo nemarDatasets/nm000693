@@ -9,7 +9,10 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.6084/m9.figshare.34810179.v1",
-    "https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179"
+    "https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179",
+    "https://doi.org/10.3389/fnagi.2026.1981896",
+    "https://doi.org/10.6084/m9.figshare.c.8798331.v1",
+    "https://tru.arcabc.ca/_flysystem/repo-bin/2025-06/JaidaLewis%20Honours%20Thesis%20May2024.pdf"
   ],
   "GeneratedBy": [
     {
@@ -31,5 +34,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.9"
+  "Version": "1.0.10",
+  "EthicsApprovals": [
+    "All participants gave written consent prior to testing. This study was approved by the Thompson Rivers University research ethics board. (Lewis 2024 TRU B.Sc. Honours Thesis, p. 8, https://tru.arcabc.ca/_flysystem/repo-bin/2025-06/JaidaLewis%20Honours%20Thesis%20May2024.pdf; companion paper Rakobowchuk, Lewis & Gonzalez, Front. Aging Neurosci. 2026, doi:10.3389/fnagi.2026.1981896)"
+  ]
 }
