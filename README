@@ -1,10 +1,15 @@
-# fNIRS during 1-back, 2-back and 3-back working memory tasks in younger and older adults (Gonzalez and Rakobowchuk 2026)
+# fNIRS data (.snirfs)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
 Older adult and young adult data across 1, 2 and 3 Back
+
+
+## Citation and contact
+
+Claudia Gonzalez, Mark Rakobowchuk. "fNIRS data (.snirfs)". https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -14,6 +19,17 @@ Older adult and young adult data across 1, 2 and 3 Back
 - Creators (repository metadata): Claudia Gonzalez; Mark Rakobowchuk
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: All participants gave written consent prior to testing. This study was approved by the Thompson Rivers University research ethics board. (Lewis 2024 TRU B.Sc. Honours Thesis, p. 8, https://tru.arcabc.ca/_flysystem/repo-bin/2025-06/JaidaLewis%20Honours%20Thesis%20May2024.pdf; companion paper Rakobowchuk, Lewis & Gonzalez, Front. Aging Neurosci. 2026, doi:10.3389/fnagi.2026.1981896).
+
+
+## At a glance
+
+- 57 participant(s); 342 SNIRF recording(s); task(s): 1B, 2B, 3B; sampling 25.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
