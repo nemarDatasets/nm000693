@@ -21,15 +21,15 @@ Claudia Gonzalez, Mark Rakobowchuk. "fNIRS data (.snirfs)". https://figshare.com
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0, matching the open licence stated by the source repository.
 - Ethics approvals recorded in dataset_description.json: All participants gave written consent prior to testing. This study was approved by the Thompson Rivers University research ethics board. (Lewis 2024 TRU B.Sc. Honours Thesis, p. 8, https://tru.arcabc.ca/_flysystem/repo-bin/2025-06/JaidaLewis%20Honours%20Thesis%20May2024.pdf; companion paper Rakobowchuk, Lewis & Gonzalez, Front. Aging Neurosci. 2026, doi:10.3389/fnagi.2026.1981896).
 
 
 ## At a glance
 
-- 57 participant(s); 342 SNIRF recording(s); task(s): 1B, 2B, 3B; sampling 25.0 Hz (conversion is signal-identical; details in Conversion below).
+- 57 participant(s); 171 SNIRF recording(s); task(s): 1B, 2B, 3B; sampling 25.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
@@ -51,11 +51,11 @@ Claudia Gonzalez, Mark Rakobowchuk. "fNIRS data (.snirfs)". https://figshare.com
 
 ## Conversion
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate set to unknown (no acquisition date retained in SNIRF headers), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from numeric source codes to BIDS labels is included in sourcedata/subject_map.tsv (anonymous study numbers 301-368 mapped identically to BIDS labels; no names, initials, or dates).
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 170 of 170 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Original raw .snirf recordings are not included under sourcedata/figshare_34810179/ in this release (omitted because they retain acquisition dates; all 171 recordings are preserved signal-identically in BIDS SNIRF under sub-*/nirs/ with MeasurementDate set to unknown, and original files remain available at https://doi.org/10.6084/m9.figshare.34810179.v1).
 
 ## Optode positions
 
@@ -77,7 +77,7 @@ Claudia Gonzalez, Mark Rakobowchuk. "fNIRS data (.snirfs)". https://figshare.com
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_34810179/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_34810179/: provenance manifests (MANIFEST.tsv, EXCLUDED.tsv) only; the 171 original .snirf files were omitted to avoid retaining unredacted acquisition dates (original files remain at https://doi.org/10.6084/m9.figshare.34810179.v1). sourcedata/ also retains LICENCE-source.txt, subject_map.tsv (numeric codes 301-368 only), and paper/10.6084_m9.figshare.34810179.v1.txt.
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout VARIES, 7 outlier recordings.

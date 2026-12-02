@@ -1,3 +1,9 @@
+1.0.12 2026-12-02
+  - Omitted 171 redundant original .snirf copies from sourcedata/figshare_34810179/ (retaining manifests and metadata text) to reconcile README with sourcedata/ and remove unredacted source acquisition dates.
+  - Set SNIRF metaDataTags/MeasurementDate to 'unknown' across 171 BIDS SNIRF files under sub-*/nirs/ (verified bit-identical neural signal arrays, time vectors, probe, and stim groups).
+  - Reconciled README (At a glance recording count, sourcedata inventory, subject_map.tsv documentation, CC-BY-4.0 licence wording), sourcedata/README, and code/pipeline/fnirs_deposit.sh ($HOME path); kept author title 'fNIRS data (.snirfs)' from Figshare V1.
+  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+
 1.0.11 2026-12-02
   - Enrichment: Name 'fNIRS data (.snirfs): older and young adults, 1-, 2- and 3-back' -> author title.
   - Enrichment: SourceDatasets DOI bare.
