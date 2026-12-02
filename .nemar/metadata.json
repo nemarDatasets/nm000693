@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "fNIRS data (.snirfs)",
-  "description": "Continuous-wave fNIRS recordings from 57 younger and older adults performing 1-back, 2-back and 3-back working memory tasks. The dataset comprises 170 SNIRF recordings sampled at 25 Hz at 762 and 842 nm, converted to BIDS-NIRS with signals unchanged. It supports analysis of load-dependent prefrontal hemodynamic responses in aging.",
-  "methods_description": "Raw continuous-wave fNIRS (SNIRF dataType 1) was recorded at two wavelengths (762 and 842 nm) with a 2-D probe layout of about 10 sources and 8 detectors. Each participant completed one recording per n-back load (1B, 2B, 3B), with alternating Rest and Nback blocks marked by 5 s stimulus markers. All participants gave written consent.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 57 older and young adults performing 1-back, 2-back and 3-back working memory tasks. Data were recorded as continuous-wave intensity at 762 and 842 nm, sampled at 25 Hz, and converted to BIDS-NIRS in SNIRF format without altering the signals. The recordings include block events for Rest and Nback conditions.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 762 and 842 nm with 10 sources and 8 detectors (2-D probe layout), mainly at 25 Hz. Each participant completed one recording per n-back load (1B, 2B, 3B), with Rest and Nback blocks marked by 5 s stimulus markers. All participants gave written consent, and the study was approved by the Thompson Rivers University research ethics board.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,15 +15,18 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "n-back task"
     },
     {
       "term": "working memory"
     },
     {
-      "term": "Aging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+      "term": "aging"
     },
     {
       "term": "older adults"
@@ -51,7 +54,7 @@
     {
       "identifier": "10.3389/fnagi.2026.1981896",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.6084/m9.figshare.c.8798331.v1",
@@ -77,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3e7b8bd3bb95e28fca37c9411214617c6af9a9b52f9632f5fb9e980fb332cf17"
+  "source_hash": "de38ca9172ef79996e2ec60523001fe7123d12149ead84d1ecde4ba6227bb5f3"
 }
