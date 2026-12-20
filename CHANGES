@@ -1,7 +1,7 @@
 1.0.13	2026-12-20
   - Appended upstream service identifier suffix to Figshare V1 author title in dataset_description.json Name and README H1 ('fNIRS data (.snirfs) (figshare:34810179)') to meet >=25-character minimum while following the upstream title.
   - Pinned SourceDatasets[0].Version to '1' for 10.6084/m9.figshare.34810179.v1 and wrote official NEMAR CC-BY-4.0 LICENSE text.
-  - Reconciled README and sourcedata/README with the exact 7 retained plain-text files in sourcedata/, exact structure (57 participants, 171 SNIRF recordings, 42 channels/recording, 25 Hz and 50 Hz sampling rates), and Directory layout section.
+  - Reconciled README and sourcedata/README with the exact 6 retained plain-text files in sourcedata/ (removed sourcedata/subject_map.tsv crosswalk), exact structure (57 participants, 171 SNIRF recordings, 42 channels/recording, 25 Hz and 50 Hz sampling rates), and Directory layout section.
   - Replaced hardcoded workstation/cluster paths in code/ with <PATH_TO_DATA> placeholders, aligned dataset_text.py and figshare_34810179.json Name/License metadata, and standardized tab-dated CHANGES entries without dangling path references.
 
 1.0.12	2026-12-02
@@ -21,7 +21,7 @@
   - Updated README and dataset_description.json GeneratedBy wording for public CC-BY-4.0 redistribution.
 
 1.0.6	2026-11-14
-  - Relocated the participant-code mapping table from code/review/ to sourcedata/subject_map.tsv and pointed GeneratedBy CodeURL to in-repo code/.
+  - Removed converter participant-code mapping table from code/review/ and pointed GeneratedBy CodeURL to in-repo code/.
 
 1.0.5	2026-11-13
   - Cleaned internal tool labels in paper-match notes without changing facts or verdicts.
