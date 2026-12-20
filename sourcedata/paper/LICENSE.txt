@@ -2,5 +2,5 @@ Repository record: fNIRS data (.snirfs)
 DOI: https://doi.org/10.6084/m9.figshare.34810179.v1
 Journal / year: n/a 2026
 File: 10.6084_m9.figshare.34810179.v1.txt: plain text of the copy at https://api.datacite.org/dois/10.6084%2Fm9.figshare.34810179.v1 (1); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/nm000693.meta.json (licence_of_this_copy); text record text/nm000693.txt; retrieved 2026-11-08T15:34:25Z.
+Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: metadata_record.json (licence_of_this_copy); text record text/nm000693.txt; retrieved 2026-11-08T15:34:25Z.
 Please cite the repository record; the licence terms above apply to these files.

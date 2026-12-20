@@ -59,7 +59,8 @@ nm000693/
 ├── task-1B_events.json
 ├── task-2B_events.json
 ├── task-3B_events.json
-├── sub-301/ .. sub-368/          # 57 non-contiguous participant directories (listed in participants.tsv; 171 SNIRF runs)
+├── sub-301/ .. sub-368/          # 57 non-contiguous participant folders (listed in participants.tsv)
+│   └── nirs/                     # 171 runs: *_nirs.snirf, *_nirs.json, *_channels.tsv, *_events.tsv, *_coordsystem.json, *_optodes.tsv
 ├── code/                         # Sanitized conversion, pipeline, paper_match, processing, and QC scripts
 └── sourcedata/                   # 7 plain-text provenance, licence, manifest, and numeric subject-map files
     ├── LICENCE-source.txt
