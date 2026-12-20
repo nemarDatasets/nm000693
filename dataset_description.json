@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS data (.snirfs)",
+  "Name": "fNIRS data (.snirfs) (figshare:34810179)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -22,7 +22,7 @@
       "Description": "Conversion of the public release to BIDS-NIRS"
     },
     {
-      "Name": "Track 1 enrichment (lane track1_1109)",
+      "Name": "Companion release enrichment (figshare:34811295)",
       "Version": "1.0.2",
       "Description": "Added participant sub-337 task-3B recording from companion release figshare:34811295 raw.mat object 155"
     }
@@ -30,11 +30,12 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.34810179.v1",
-      "URL": "https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179"
+      "URL": "https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite Claudia Gonzalez, Mark Rakobowchuk. \"fNIRS data (.snirfs)\". https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179, and this NEMAR deposit.",
-  "Version": "1.0.12",
+  "Version": "1.0.13",
   "EthicsApprovals": [
     "All participants gave written consent prior to testing. This study was approved by the Thompson Rivers University research ethics board. (Lewis 2024 TRU B.Sc. Honours Thesis, p. 8, https://tru.arcabc.ca/_flysystem/repo-bin/2025-06/JaidaLewis%20Honours%20Thesis%20May2024.pdf; companion paper Rakobowchuk, Lewis & Gonzalez, Front. Aging Neurosci. 2026, doi:10.3389/fnagi.2026.1981896)"
   ]

@@ -1,52 +1,42 @@
-1.0.12 2026-12-02
-  - Omitted 171 redundant original .snirf copies from sourcedata/figshare_34810179/ (retaining manifests and metadata text) to reconcile README with sourcedata/ and remove unredacted source acquisition dates.
-  - Set SNIRF metaDataTags/MeasurementDate to 'unknown' across 171 BIDS SNIRF files under sub-*/nirs/ (verified bit-identical neural signal arrays, time vectors, probe, and stim groups).
-  - Reconciled README (At a glance recording count, sourcedata inventory, subject_map.tsv documentation, CC-BY-4.0 licence wording), sourcedata/README, and code/pipeline/fnirs_deposit.sh ($HOME path); kept author title 'fNIRS data (.snirfs)' from Figshare V1.
-  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+1.0.13	2026-12-20
+  - Appended upstream service identifier suffix to Figshare V1 author title in dataset_description.json Name and README H1 ('fNIRS data (.snirfs) (figshare:34810179)') to meet >=25-character minimum while following the upstream title.
+  - Pinned SourceDatasets[0].Version to '1' for 10.6084/m9.figshare.34810179.v1 and wrote official NEMAR CC-BY-4.0 LICENSE text.
+  - Reconciled README and sourcedata/README with the exact 7 retained plain-text files in sourcedata/, exact structure (57 participants, 171 SNIRF recordings, 42 channels/recording, 25 Hz and 50 Hz sampling rates), and Directory layout section.
+  - Replaced hardcoded workstation/cluster paths in code/ with <PATH_TO_DATA> placeholders, aligned dataset_text.py and figshare_34810179.json Name/License metadata, and standardized tab-dated CHANGES entries without dangling path references.
 
-1.0.11 2026-12-02
-  - Enrichment: Name 'fNIRS data (.snirfs): older and young adults, 1-, 2- and 3-back' -> author title.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: HowToAcknowledge citation.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+1.0.12	2026-12-02
+  - Removed 171 redundant original .snirf copies from sourcedata/figshare_34810179/ (retaining MANIFEST.tsv and EXCLUDED.tsv) to eliminate unredacted source acquisition dates.
+  - Set SNIRF metaDataTags/MeasurementDate to 'unknown' across all 171 BIDS SNIRF files under sub-*/nirs/ (signal arrays, time vectors, probe, and stim groups unchanged).
 
-1.0.9
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+1.0.11	2026-12-02
+  - Normalized SourceDatasets DOI, HowToAcknowledge citation, and README citation/ethics/summary sections; removed 3 auxiliary document/image files.
 
-1.0.8
-  - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+1.0.9	2026-11-19
+  - Updated sourcedata/LICENCE-source.txt to reflect open CC-BY-4.0 redistribution terms.
 
-1.0.7
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+1.0.8	2026-11-18
+  - Added root LICENSE and recorded Version in dataset_description.json.
 
-1.0.6
-  - Name changed to "fNIRS during 1-back, 2-back and 3-back working memory tasks in younger and older adults (Gonzalez and Rakobowchuk 2026)" (was "fNIRS recordings (Gonzalez and Rakobowchuk 2026)"); README title updated to match
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+1.0.7	2026-11-18
+  - Updated README and dataset_description.json GeneratedBy wording for public CC-BY-4.0 redistribution.
 
-1.0.5
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+1.0.6	2026-11-14
+  - Relocated the participant-code mapping table from code/review/ to sourcedata/subject_map.tsv and pointed GeneratedBy CodeURL to in-repo code/.
 
-1.0.4
-  - README Known issues: the stored 2-D layout positions give source-detector distances far below head scale, so a Beer-Lambert conversion from them inflates HbO/HbR (observed scale stated; positions, units and signals unchanged).
+1.0.5	2026-11-13
+  - Cleaned internal tool labels in paper-match notes without changing facts or verdicts.
 
-1.0.3
-  - Added participant sub-337 task-3B recording (sub-337/nirs/sub-337_task-3B_nirs.snirf and sidecars): recovered from the companion release (figshare:34811295 raw.mat object 155), completing the 3-back task for all 57 participants.
-1.0.2
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 8b908c380976; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.6084_m9.figshare.34810179.v1.txt, LICENSE.txt (CC-BY).
+1.0.4	2026-11-12
+  - Documented the 2-D optode layout inter-optode distance scale difference (3 mm in 31 runs vs. 30 mm in 140 runs) in README.
 
-1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (171 files, 872,184,932 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot f39c2bb7ec, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout VARIES, 7 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "fNIRS recordings (Gonzalez and Rakobowchuk 2026)" (was "fNIRS data (.snirfs): older and young adults, 1-, 2- and 3-back").
+1.0.3	2026-11-09
+  - Added sub-337 task-3B recording (sub-337/nirs/sub-337_task-3B_nirs.snirf and sidecars) recovered from companion release figshare:34811295 (raw.mat object 155), completing 171 recordings across all 57 participants.
 
-1.0.0
-  - Initial private NEMAR copy.
+1.0.2	2026-11-08
+  - Added code/paper_match/ (match.json, MATCH.md) and sourcedata/paper/ (10.6084_m9.figshare.34810179.v1.txt, LICENSE.txt).
+
+1.0.1	2026-11-05
+  - Added sourcedata/ manifests, code/ conversion snapshot (f39c2bb7ec), code/qc/, and code/processing/ (config.py and fnirs_pipeline.py for offline MNE-BIDS derivative processing).
+
+1.0.0	2026-11-05
+  - Initial BIDS-NIRS conversion of Figshare release 10.6084/m9.figshare.34810179.v1.

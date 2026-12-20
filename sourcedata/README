@@ -1,22 +1,17 @@
-# sourcedata of this NEMAR BIDS release
+# Source provenance (`sourcedata/`)
 
-## figshare_34810179/: the original release (metadata and manifests retained; see notes below)
+## `figshare_34810179/`: provenance manifests and metadata text
 
-- Source: figshare figshare:34810179, DOI https://doi.org/10.6084/m9.figshare.34810179.v1, URL https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179
-- Title (repository metadata): fNIRS data (.snirfs)
-- Retrieved: 2026-11-03T21:53:49Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 171 of 171 original files (872,184,932 of 872,184,932 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: figshare_34810179/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 171}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 173 files) are not part of the release and are not included.
-
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: figshare_34810179/EXCLUDED.tsv.
-- Dates and times: 171 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
-## Updates in this release
-
-- Removed the 171 redundant unredacted original .snirf files from sourcedata/figshare_34810179/ because they carried day-level acquisition dates; MANIFEST.tsv, EXCLUDED.tsv, LICENCE-source.txt, subject_map.tsv (anonymous numeric codes 301-368), and sourcedata/paper/ metadata text are retained, and all 171 recordings are preserved signal-identically under sub-*/nirs/.
+- **Upstream source**: Figshare `34810179` (`Version 1`), DOI https://doi.org/10.6084/m9.figshare.34810179.v1, URL https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179
+- **Upstream author title**: `fNIRS data (.snirfs)`
+- **Creators**: Claudia Gonzalez; Mark Rakobowchuk
+- **Licence**: `CC-BY-4.0` (https://creativecommons.org/licenses/by/4.0/legalcode); see `sourcedata/LICENCE-source.txt`.
+- **Retained files in `sourcedata/` (7 text files total)**:
+  1. `sourcedata/README` — this provenance and screening summary.
+  2. `sourcedata/LICENCE-source.txt` — upstream `CC-BY-4.0` DataCite rights statement.
+  3. `sourcedata/subject_map.tsv` — identity mapping of anonymous numeric participant codes (`301`–`368`) to BIDS participant labels (`sub-301`–`sub-368`), containing no names, initials, or dates.
+  4. `sourcedata/figshare_34810179/MANIFEST.tsv` — per-file sizes, SHA-256 and MD5 checksums (171/171 MD5 matches against Figshare API), and HDF5 header date-screen counts for the 171 upstream `.snirf` files.
+  5. `sourcedata/figshare_34810179/EXCLUDED.tsv` — direct-identifier exclusion table (0 files had direct personal identifiers).
+  6. `sourcedata/paper/10.6084_m9.figshare.34810179.v1.txt` — plain-text DataCite record snapshot.
+  7. `sourcedata/paper/LICENSE.txt` — `CC-BY-4.0` attribution notice for the DataCite text snapshot.
+- **Omitted raw upstream `.snirf` binaries**: The 171 unredacted upstream `.snirf` files (`872,184,932` bytes) are omitted from `sourcedata/figshare_34810179/` because their native `/nirs/metaDataTags/MeasurementDate` entries carry day-level acquisition dates (`date_strings = 1` in `MANIFEST.tsv`). All 171 recordings are preserved with bit-identical optical signal arrays, time vectors, probe geometry, and stimulus tables in BIDS `sub-*/nirs/*_nirs.snirf` with `MeasurementDate` set to `"unknown"`, and original files remain publicly accessible at https://doi.org/10.6084/m9.figshare.34810179.v1.
