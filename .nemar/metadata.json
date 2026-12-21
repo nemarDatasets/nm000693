@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS data (.snirfs) (figshare:34810179)",
-  "description": "Raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants (29 older and 28 younger adults) performing an n-back working-memory task at three load levels (1-back, 2-back, 3-back). The dataset comprises 171 SNIRF recordings with 42 channels each, converted to BIDS-NIRS from the original Figshare release. It supports investigation of load-dependent prefrontal hemodynamic responses in aging.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 10 sources and 8 detectors (21 source-detector pairs, 42 channels) at two wavelengths (762/842 nm or 760/850 nm), sampled at 25 Hz (166 recordings) or 50 Hz (5 recordings). Each participant completed 1-back, 2-back and 3-back runs with Nback and Rest blocks (5 s markers). Source SNIRF signals were converted to BIDS without filtering or resampling, and metadata tags were sanitized.",
+  "description": "A BIDS-NIRS conversion of a continuous-wave functional near-infrared spectroscopy (fNIRS) dataset from 57 younger and older adults performing an n-back working memory task at three load levels (1-back, 2-back, 3-back). It contains 171 SNIRF recordings with 42 channels each, along with event tables and 2-D optode layouts. The data support studies of load-dependent hemodynamic responses in aging.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 10 sources and 8 detectors forming 21 source-detector pairs at two wavelengths (762/842 nm or 760/850 nm), sampled at 25 Hz (50 Hz in a few runs). Each participant completed 1-back, 2-back and 3-back runs with Nback and Rest condition markers. The SNIRF conversion was signal-identical to the source files, and metadata tags were sanitized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -12,27 +12,10 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
+      "term": "functional near-infrared spectroscopy"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "working memory"
-    },
-    {
-      "term": "n-back task"
-    },
-    {
-      "term": "aging"
-    },
-    {
-      "term": "older adults"
-    },
-    {
-      "term": "SNIRF"
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -80,5 +63,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "fcf75afc167a8a0b4adf0256f5fad8b581750d5f60079a488ec333240bcd0390"
+  "source_hash": "4acc5a925c30b1fedfa16d82294e8a6c1ff5d8d5136238c3bf45dd6fba82770d"
 }
