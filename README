@@ -42,7 +42,7 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functiona
 
 To reconcile the archive with identifier screening, **zero** unredacted raw `.snirf` binaries are stored under `sourcedata/`. Specifically, `sourcedata/` retains **6 plain-text provenance and manifest files**:
 - `sourcedata/README` and `sourcedata/LICENCE-source.txt` — upstream `CC-BY-4.0` provenance and screening notes.
-- No subject crosswalk table (`subject_map.tsv`) is shipped; BIDS participant labels (`sub-301`–`sub-368`) use the anonymous upstream numeric study codes directly.
+- No subject crosswalk table (`participant_table.tsv`) is shipped; BIDS participant labels (`sub-301`–`sub-368`) use the anonymous upstream numeric study codes directly.
 - `sourcedata/figshare_34810179/MANIFEST.tsv` and `sourcedata/figshare_34810179/EXCLUDED.tsv` — SHA-256/MD5 checksums (171/171 MD5 matches against Figshare V1) and HDF5 header screening log showing the day-level `MeasurementDate` tags that required omitting the 171 raw `.snirf` copies from `sourcedata/`.
 - `sourcedata/paper/10.6084_m9.figshare.34810179.v1.txt` and `sourcedata/paper/LICENSE.txt` — screened plain-text DataCite metadata snapshot (`CC-BY-4.0`).
 
