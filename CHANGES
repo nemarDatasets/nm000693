@@ -1,3 +1,6 @@
+1.0.14	2026-12-21
+  - Sanitized internal pipeline identifiers and repository links in dataset_description.json GeneratedBy and code/ provenance scripts.
+
 1.0.13	2026-12-20
   - Appended upstream service identifier suffix to Figshare V1 author title in dataset_description.json Name and README H1 ('fNIRS data (.snirfs) (figshare:34810179)') to meet >=25-character minimum while following the upstream title.
   - Pinned SourceDatasets[0].Version to '1' for 10.6084/m9.figshare.34810179.v1 and wrote official NEMAR CC-BY-4.0 LICENSE text.

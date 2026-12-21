@@ -1,3 +1,2 @@
-REVIEW FIX resolved and re-gated (coordinator, 2026-11-05T03:09:50Z)
-review: R6/reviews/figshare_34810179.md
-verification: R6/reviews/verify/figshare_34810179.md (VERIFY: RESOLVED, every P0/P1 checked against the current tree); GATE_OK on f39c2bb7ec
+BIDS conversion and metadata verification summary: VERDICT=PASS / VERIFY=RESOLVED.
+Review notes: code/review/figshare_34810179.md, code/review/packets__figshare_34810179.md, code/review/verify__figshare_34810179.md

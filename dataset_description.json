@@ -16,7 +16,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (scripts/fnirs_bids)",
       "Version": "f39c2bb7ec",
       "CodeURL": "https://github.com/nemarDatasets/nm000693/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -35,7 +35,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite Claudia Gonzalez, Mark Rakobowchuk. \"fNIRS data (.snirfs)\". https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179, and this NEMAR deposit.",
-  "Version": "1.0.13",
+  "Version": "1.0.14",
   "EthicsApprovals": [
     "All participants gave written consent prior to testing. This study was approved by the Thompson Rivers University research ethics board. (Lewis 2024 TRU B.Sc. Honours Thesis, p. 8, https://tru.arcabc.ca/_flysystem/repo-bin/2025-06/JaidaLewis%20Honours%20Thesis%20May2024.pdf; companion paper Rakobowchuk, Lewis & Gonzalez, Front. Aging Neurosci. 2026, doi:10.3389/fnagi.2026.1981896)"
   ]
