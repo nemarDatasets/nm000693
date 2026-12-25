@@ -1,5 +1,7 @@
 # fNIRS data (.snirfs) (figshare:34810179)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functional near-infrared spectroscopy (fNIRS) release **"fNIRS data (.snirfs)"** from Figshare Version 1 (`10.6084/m9.figshare.34810179.v1`, https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179). Following NEMAR upstream-title naming rules for short (<25 character) upstream titles, `(figshare:34810179)` is appended to the verbatim Figshare V1 author title `"fNIRS data (.snirfs)"`.
 
 ## Citation and upstream source
