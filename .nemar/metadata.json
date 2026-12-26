@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS data (.snirfs): load-dependent responses in aging (n-back task)",
-  "description": "Raw continuous-wave fNIRS recordings from 57 adults (28 younger, 29 older) performing a 1-, 2- and 3-back working-memory task, converted to BIDS-NIRS from SNIRF files. The dataset supports study of load-dependent prefrontal hemodynamic responses in aging. It contains 171 SNIRF files with 42 intensity channels each, along with events tables marking task blocks and rest periods.",
-  "methods_description": "Data were acquired with an Artinis Medical Systems Brite fNIRS system, nominally at 25 Hz (per-file sampling rates vary). Each file has 42 intensity channels covering 21 source-detector pairs at two wavelengths, with 3 cm spacing and a 1.5 cm short-separation channel. Participants performed 1-back, 2-back and 3-back blocks interleaved with rest periods.",
+  "description": "Raw continuous-wave fNIRS recordings from 57 adults (28 younger, 29 older) performing an n-back working-memory task at 1-back, 2-back and 3-back loads. The dataset supports investigation of load-dependent prefrontal hemodynamic responses in aging. It is provided in BIDS-NIRS format as SNIRF files with 42 intensity channels per file, plus events tables marking n-back blocks and rest periods.",
+  "methods_description": "Data were acquired with an Artinis Medical Systems Brite fNIRS system at a nominal 25 Hz (some files at 50 Hz). Each recording has 42 intensity channels covering 21 source-detector pairs at two wavelengths, with 3 cm spacing and a 1.5 cm short-separation channel. Participants performed 1-back, 2-back and 3-back blocks interleaved with rest periods.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,7 +32,7 @@
       "term": "cognitive load"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -86,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "bd7e0172b1b83c9ad8056d921b233c77d3478d4312534c7589775c5acdb809e9"
+  "source_hash": "93127607cfa4d05619d97baff5416ddbe37170f9ffda8e030a4e5db17641de80"
 }
