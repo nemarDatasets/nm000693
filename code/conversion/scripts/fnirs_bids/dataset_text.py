@@ -114,7 +114,7 @@ def description(row, plan, commit, cfg, src_dd=None):
             uniq.append(r_)
     refs = uniq
     d = {
-        'Name': cfg.get('name') or 'fNIRS data (.snirfs) (figshare:34810179)',
+        'Name': cfg.get('name') or 'fNIRS data (.snirfs)',
         'BIDSVersion': bw.BIDS_VERSION,
         'DatasetType': 'raw',
         'License': cfg.get('license') or 'CC-BY-4.0',

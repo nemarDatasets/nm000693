@@ -5,5 +5,8 @@
   "NIRSSourceOptodeCount": 10,
   "NIRSDetectorOptodeCount": 8,
   "RecordingDuration": 283.72,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "Artinis Medical Systems",
+  "ManufacturersModelName": "Brite",
+  "TaskDescription": "3-back working memory task alternating with rest."
 }

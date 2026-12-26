@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS data (.snirfs) (figshare:34810179)",
+  "Name": "fNIRS data (.snirfs)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -8,11 +8,9 @@
     "Mark Rakobowchuk"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.6084/m9.figshare.34810179.v1",
-    "https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179",
+    "https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179/1",
     "https://doi.org/10.3389/fnagi.2026.1981896",
-    "https://doi.org/10.6084/m9.figshare.c.8798331.v1",
-    "https://tru.arcabc.ca/_flysystem/repo-bin/2025-06/JaidaLewis%20Honours%20Thesis%20May2024.pdf"
+    "https://doi.org/10.6084/m9.figshare.c.8798331.v1"
   ],
   "GeneratedBy": [
     {
@@ -24,19 +22,19 @@
     {
       "Name": "Companion release enrichment (figshare:34811295)",
       "Version": "1.0.2",
-      "Description": "Added participant sub-337 task-3B recording from companion release figshare:34811295 raw.mat object 155"
+      "Description": "The conversion history attributes one 3-back file to a companion export. Its optical samples repeat the 2-back signal, as in the Figshare SNIRF pair."
     }
   ],
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.34810179.v1",
-      "URL": "https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179",
+      "URL": "https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179/1",
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite Claudia Gonzalez, Mark Rakobowchuk. \"fNIRS data (.snirfs)\". https://figshare.com/articles/dataset/fNIRS_data_snirfs_/34810179, and this NEMAR deposit.",
-  "Version": "1.0.15",
+  "HowToAcknowledge": "Please cite Gonzalez, Claudia and Rakobowchuk, Mark (2026). fNIRS data (.snirfs). Figshare, version 1. https://doi.org/10.6084/m9.figshare.34810179.v1",
+  "Version": "1.0.16",
   "EthicsApprovals": [
-    "All participants gave written consent prior to testing. This study was approved by the Thompson Rivers University research ethics board. (Lewis 2024 TRU B.Sc. Honours Thesis, p. 8, https://tru.arcabc.ca/_flysystem/repo-bin/2025-06/JaidaLewis%20Honours%20Thesis%20May2024.pdf; companion paper Rakobowchuk, Lewis & Gonzalez, Front. Aging Neurosci. 2026, doi:10.3389/fnagi.2026.1981896)"
+    "The studies involving humans were approved by Thompson Rivers University ethics board. The studies were conducted in accordance with the local legislation and institutional requirements. The participants provided their written informed consent to participate in this study."
   ]
 }

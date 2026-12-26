@@ -147,7 +147,7 @@ def epmc_one(q):
 
 
 def crossref_get(doi):
-    st, js, _ = jget(f'https://api.crossref.org/works/{urllib.parse.quote(doi, safe="/")}?mailto={MAILTO}')
+    st, js, _ = jget(f'https://api.crossref.org/works/{urllib.parse.quote(doi, safe="/")}')
     return (js or {}).get('message') if st == 200 else None
 
 
@@ -472,7 +472,7 @@ def get_fulltext(paper):
                 if os.path.exists(pc):
                     data = open(pc, 'rb').read()
                 else:
-                    req = urllib.request.Request(u, headers={'User-Agent': 'eegdash-fnirs500/0.1 (mailto:%s)' % MAILTO})
+                    req = urllib.request.Request(u, headers={'User-Agent': 'eegdash-fnirs500/0.1'})
                     time.sleep(1.0)
                     data = urllib.request.urlopen(req, timeout=40).read(40_000_000)
                     if data[:4] == b'%PDF':
