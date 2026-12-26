@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS data (.snirfs): Characterizing load-dependent fNIRS responses in aging using behavioural PLS and scale-invariance analysis",
-  "description": "Raw continuous-wave fNIRS recordings from 57 adults (28 younger, 29 older) performing a 1-, 2- and 3-back working-memory task. The data were collected to characterize load-dependent hemodynamic responses in aging using behavioural PLS and scale-invariance analysis. The BIDS-NIRS conversion comprises 171 SNIRF files, each with 42 intensity channels covering 21 source-detector pairs at two wavelengths, and with events tables marking n-back and rest blocks.",
-  "methods_description": "Data were acquired with an Artinis Medical Systems Brite fNIRS system, nominally at 25 Hz. Each file has 42 intensity channels (21 source-detector pairs, two wavelengths), with 3 cm spacing and a 1.5 cm short-separation channel. Participants performed 1-back, 2-back and 3-back working-memory blocks alternating with rest periods.",
+  "description": "Raw continuous-wave fNIRS recordings from 57 adults (28 younger, 29 older) performing an n-back working-memory task at 1-back, 2-back and 3-back loads. The dataset supports analysis of load-dependent prefrontal hemodynamic responses in aging using behavioural PLS and scale-invariance approaches. It is distributed as 171 SNIRF files converted to BIDS-NIRS, with events tables marking task blocks and rest periods.",
+  "methods_description": "Data were acquired with an Artinis Medical Systems Brite fNIRS system, nominally at 25 Hz, though five files indicate 50 Hz. Each file has 42 intensity channels covering 21 source-detector pairs at two wavelengths, with 3 cm source-detector spacing and a 1.5 cm short-separation channel. Participants completed 1-back, 2-back and 3-back blocks alternating with rest periods.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -60,6 +60,11 @@
       "identifier": "10.6084/m9.figshare.c.8798331.v1",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.c.8798331",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -81,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "51e7ea43c6f774966329ca0d8ba5459d41bc73a977d59801331dce8e8aa49f87"
+  "source_hash": "1fc3cf868c03aeef6531a3c38744fba95be610d64f448d900ddb6cb5e8ef0b4f"
 }
