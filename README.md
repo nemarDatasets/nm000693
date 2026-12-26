@@ -19,6 +19,8 @@ The current tree contains no sourcedata directory, original exports, source mani
 
 The paper describes an Artinis Medical Systems Brite system at 25 Hz. The deposited time vectors indicate 25 Hz in 166 files and 50 Hz in five. Use the per-file sampling frequency. Each file contains 42 intensity channels covering 21 source–detector pairs at two wavelengths. The 2-D optode layouts vary in scale and are unsuitable for estimating physical distances. The study reports 3 cm spacing with a 1.5 cm short-separation channel. For sub-323 the 1B layout in the optode table differs from the layouts in the 2B and 3B files. Consult each SNIRF probe group for the corresponding layout.
 
+Each SNIRF file also holds 13 side channels (`aux1` to `aux13`), sampled at the same rate as the optical signals (25 or 50 Hz). The files give no description or unit for them, so their meaning is unknown, and they are not listed in the channel tables. In some recordings, some of them are constant.
+
 The events tables identify working-memory blocks (Nback) and rest periods (Rest). The 5-second duration describes the stimulus marker, not the duration of the block.
 
 ## Ethics

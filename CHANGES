@@ -1,5 +1,6 @@
 1.0.16	2026-12-26
-  - Restored the Figshare version 1 title “fNIRS data (.snirfs)” and pinned the source URL for 10.6084/m9.figshare.34810179.v1.
+  - The Name and README heading start with the Figshare version 1 title “fNIRS data (.snirfs)” and add a subtitle that names the topic and task. Pinned the source URL for 10.6084/m9.figshare.34810179.v1.
+  - README: described the 13 side channels in each SNIRF file.
   - Corrected the inventory after removal of sourcedata and the earlier claim about a recovered 3-back run. The 171 files contain 170 distinct optical signals.
   - Rebuilt SNIRF containers with fixed date and time placeholders. Added instrument and task metadata, clarified sampling rates and quoted the study ethics statement.
   - Updated conversion notes and added NeuralReport quality control.
@@ -51,9 +52,3 @@
 
 1.0.0	2026-11-05
   - Initial BIDS-NIRS conversion of Figshare release 10.6084/m9.figshare.34810179.v1.
-
-2026-12-26
-	- Restored dataset_description.json Name and README.md H1 to the exact upstream Figshare v1 title ("fNIRS data (.snirfs)") per reviewer feedback.
-
-2026-12-26
-	- Expanded dataset_description.json Name and README.md H1 from 20-char Figshare v1 title prefix with a concise descriptive subtitle to meet the 25-character minimum.
