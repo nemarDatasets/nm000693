@@ -54,3 +54,6 @@
 
 2026-12-26
 	- Restored dataset_description.json Name and README.md H1 to the exact upstream Figshare v1 title ("fNIRS data (.snirfs)") per reviewer feedback.
+
+2026-12-26
+	- Expanded dataset_description.json Name and README.md H1 from 20-char Figshare v1 title prefix with a concise descriptive subtitle to meet the 25-character minimum.

@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS data (.snirfs)",
+  "Name": "fNIRS data (.snirfs): load-dependent responses in aging (n-back task)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
