@@ -51,3 +51,6 @@
 
 1.0.0	2026-11-05
   - Initial BIDS-NIRS conversion of Figshare release 10.6084/m9.figshare.34810179.v1.
+
+2026-12-26
+	- Restored dataset_description.json Name and README.md H1 to the exact upstream Figshare v1 title ("fNIRS data (.snirfs)") per reviewer feedback.

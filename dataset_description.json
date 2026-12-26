@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS data (.snirfs): Characterizing load-dependent fNIRS responses in aging using behavioural PLS and scale-invariance analysis",
+  "Name": "fNIRS data (.snirfs)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
