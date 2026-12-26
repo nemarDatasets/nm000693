@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS data (.snirfs)",
-  "description": "Raw continuous-wave fNIRS recordings from 57 adults (28 younger, 29 older) performing 1-back, 2-back and 3-back working-memory tasks. The BIDS-NIRS conversion contains 171 SNIRF files, 170 of them with distinct optical time series. Each file has 42 intensity channels covering 21 source-detector pairs at two wavelengths, including a short-separation channel, plus events tables marking n-back and rest blocks.",
-  "methods_description": "Data were acquired with an Artinis Medical Systems Brite continuous-wave fNIRS system, nominally at 25 Hz (some files indicate 50 Hz). Each recording has 21 source-detector pairs at two wavelengths, 3 cm spacing and a 1.5 cm short-separation channel. Participants performed n-back blocks (1-back, 2-back, 3-back) alternating with rest periods.",
+  "title": "fNIRS data (.snirfs): Characterizing load-dependent fNIRS responses in aging using behavioural PLS and scale-invariance analysis",
+  "description": "Raw continuous-wave fNIRS recordings from 57 adults (28 younger, 29 older) performing a 1-, 2- and 3-back working-memory task. The data were collected to characterize load-dependent hemodynamic responses in aging using behavioural PLS and scale-invariance analysis. The BIDS-NIRS conversion comprises 171 SNIRF files, each with 42 intensity channels covering 21 source-detector pairs at two wavelengths, and with events tables marking n-back and rest blocks.",
+  "methods_description": "Data were acquired with an Artinis Medical Systems Brite fNIRS system, nominally at 25 Hz. Each file has 42 intensity channels (21 source-detector pairs, two wavelengths), with 3 cm spacing and a 1.5 cm short-separation channel. Participants performed 1-back, 2-back and 3-back working-memory blocks alternating with rest periods.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,12 +24,14 @@
       "term": "aging"
     },
     {
-      "term": "SNIRF"
+      "term": "partial least squares"
+    },
+    {
+      "term": "scale invariance"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
@@ -79,5 +81,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "45fceb4c795f36b46b89f2f777e8db226dacf88ddbc9ec3e4cc690932de8e2f8"
+  "source_hash": "51e7ea43c6f774966329ca0d8ba5459d41bc73a977d59801331dce8e8aa49f87"
 }
