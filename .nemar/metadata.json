@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS data (.snirfs)",
-  "description": "Raw continuous-wave fNIRS recordings from 57 adults (28 younger, 29 older) performing 1-back, 2-back and 3-back working-memory tasks. The BIDS-NIRS conversion contains 171 SNIRF files, 170 of which hold distinct optical time series. Each file has 42 intensity channels covering 21 source-detector pairs at two wavelengths. Event tables mark working-memory blocks and rest periods.",
-  "methods_description": "Data were acquired with an Artinis Medical Systems Brite continuous-wave fNIRS system, with the paper describing 25 Hz sampling. Each file has 42 intensity channels (21 source-detector pairs, two wavelengths). The study reports 3 cm source-detector spacing and a 1.5 cm short-separation channel. Participants performed 1-back, 2-back and 3-back blocks alternating with rest periods.",
+  "title": "fNIRS data (.snirfs): load-dependent responses in aging (n-back task)",
+  "description": "Raw continuous-wave fNIRS recordings from 57 adults (28 younger, 29 older) performing a 1-, 2- and 3-back working-memory task, converted to BIDS-NIRS from SNIRF files. The dataset supports study of load-dependent prefrontal hemodynamic responses in aging. It contains 171 SNIRF files with 42 intensity channels each, along with events tables marking task blocks and rest periods.",
+  "methods_description": "Data were acquired with an Artinis Medical Systems Brite fNIRS system, nominally at 25 Hz (per-file sampling rates vary). Each file has 42 intensity channels covering 21 source-detector pairs at two wavelengths, with 3 cm spacing and a 1.5 cm short-separation channel. Participants performed 1-back, 2-back and 3-back blocks interleaved with rest periods.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,22 +15,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "working memory"
-    },
-    {
       "term": "n-back task"
     },
     {
-      "term": "aging"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Memory, Short-Term",
       "subject_scheme": "MeSH",
       "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     },
     {
-      "term": "SNIRF"
+      "term": "Aging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+    },
+    {
+      "term": "cognitive load"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -84,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "45fceb4c795f36b46b89f2f777e8db226dacf88ddbc9ec3e4cc690932de8e2f8"
+  "source_hash": "bd7e0172b1b83c9ad8056d921b233c77d3478d4312534c7589775c5acdb809e9"
 }
