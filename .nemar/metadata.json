@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS data (.snirfs) (figshare:34810179)",
-  "description": "Continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 adults (29 older and 28 younger) performing an n-back working-memory task at three load levels (1-back, 2-back, 3-back). The dataset provides 171 SNIRF recordings in BIDS-NIRS format with 42 channels per recording, event tables and optode geometry. It supports research on load-dependent prefrontal hemodynamic responses in aging.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 10 sources and 8 detectors forming 21 source-detector pairs (42 channels) at two wavelengths (762/842 nm or 760/850 nm). Sampling rates were 25 Hz (166 recordings) or 50 Hz (5 recordings). Each participant completed 1-back, 2-back and 3-back runs with Nback and Rest condition markers of 5 s. Data were converted to BIDS-NIRS without filtering or resampling.",
+  "title": "fNIRS data (.snirfs)",
+  "description": "Raw continuous-wave fNIRS recordings from 57 adults (28 younger, 29 older) performing 1-back, 2-back and 3-back working-memory tasks. The BIDS-NIRS conversion contains 171 SNIRF files, 170 of them with distinct optical time series. Each file has 42 intensity channels covering 21 source-detector pairs at two wavelengths, including a short-separation channel, plus events tables marking n-back and rest blocks.",
+  "methods_description": "Data were acquired with an Artinis Medical Systems Brite continuous-wave fNIRS system, nominally at 25 Hz (some files indicate 50 Hz). Each recording has 21 source-detector pairs at two wavelengths, 3 cm spacing and a 1.5 cm short-separation channel. Participants performed n-back blocks (1-back, 2-back, 3-back) alternating with rest periods.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,14 +24,12 @@
       "term": "aging"
     },
     {
-      "term": "older adults"
-    },
-    {
-      "term": "prefrontal cortex"
+      "term": "SNIRF"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
@@ -68,9 +66,10 @@
     "nirs"
   ],
   "sizes": [
-    "2.30 GB (512 files)"
+    "2.69 GB (682 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -80,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "952140bf78108403c565775bd9f40cb28250b977210f9045b5bacfcf568bb92d"
+  "source_hash": "45fceb4c795f36b46b89f2f777e8db226dacf88ddbc9ec3e4cc690932de8e2f8"
 }
