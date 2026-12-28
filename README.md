@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000693-blue)](https://doi.org/10.82901/nemar.nm000693)
+
 # fNIRS data (.snirfs): load-dependent responses in aging (n-back task)
 
 Raw continuous-wave fNIRS measurements from 57 adults performing an n-back working-memory task. The study's final sample comprised 28 younger and 29 older adults. This BIDS-NIRS conversion contains 171 SNIRF files and **170 distinct optical time series**.
