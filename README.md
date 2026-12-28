@@ -23,6 +23,48 @@ Each SNIRF file also holds 13 side channels (`aux1` to `aux13`), sampled at the 
 
 The events tables identify working-memory blocks (Nback) and rest periods (Rest). The 5-second duration describes the stimulus marker, not the duration of the block.
 
+## Channel quality
+
+In `*_channels.tsv`, 50 of the 7,182 channel entries in 22 recordings (10 participants) are marked `bad`, because they are saturated for at least half of the recording. `status_description` gives the share. No recording was changed.
+
+**Saturation.** Bright channels stop at a ceiling of about 0.95. Each recording was divided into windows of one second. A window counts as saturated if its mean is above the typical light of the recording (the median over its channels of each channel's median) and its standard deviation is below 0.01% of that mean. In 71 channels (29 recordings), at least 10% of the windows are saturated. The 50 channels where it is at least half are marked `bad` and are in bold. Check the others before computing HbO and HbR.
+
+| Recording | Channels at the ceiling |
+| --- | --- |
+| sub-301_task-1B | S8_D8 842 |
+| sub-303_task-3B | **S8_D8 762** |
+| sub-311_task-3B | S3_D4 762, S3_D4 842 |
+| sub-323_task-2B | S6_D5 842 |
+| sub-323_task-3B | S6_D5 762, S6_D5 842 |
+| sub-332_task-3B | **S6_D6 842** |
+| sub-333_task-1B | S1_D2 762, **S4_D2 762**, **S4_D2 842**, **S6_D6 762**, **S6_D6 842** |
+| sub-333_task-2B | S1_D2 762, **S4_D2 762**, **S4_D2 842**, **S6_D6 762**, **S6_D6 842** |
+| sub-333_task-3B | **S4_D2 762**, **S4_D2 842**, **S6_D6 762**, **S6_D6 842** |
+| sub-334_task-1B | **S3_D3 762**, **S3_D4 762**, **S8_D8 762** |
+| sub-334_task-2B | **S3_D3 762**, **S3_D4 762**, S3_D4 842, S6_D6 842, S8_D6 762, S8_D6 842, **S8_D8 762** |
+| sub-334_task-3B | **S3_D3 762**, **S3_D4 762**, S3_D4 842, S6_D6 842, S8_D6 762, **S8_D8 762** |
+| sub-335_task-1B | **S5_D4 762** |
+| sub-335_task-2B | **S5_D4 762**, **S5_D4 842**, **S8_D6 762**, S8_D6 842, **S9_D6 762**, **S9_D6 842** |
+| sub-335_task-3B | **S5_D4 762**, **S5_D4 842**, **S9_D6 762**, **S9_D6 842** |
+| sub-340_task-1B | **S3_D1 762**, **S3_D1 842** |
+| sub-340_task-2B | S3_D1 762 |
+| sub-340_task-3B | S3_D1 762 |
+| sub-341_task-3B | S10_D7 842, S3_D1 762 |
+| sub-342_task-1B | **S10_D7 762** |
+| sub-342_task-2B | **S10_D7 762** |
+| sub-351_task-2B | **S3_D1 842** |
+| sub-351_task-3B | **S3_D1 842** |
+| sub-356_task-1B | **S2_D1 762**, **S8_D8 762** |
+| sub-356_task-2B | S2_D1 762, **S8_D8 762** |
+| sub-356_task-3B | **S2_D1 762**, **S8_D8 762** |
+| sub-357_task-1B | **S6_D5 762**, **S6_D5 842** |
+| sub-357_task-2B | **S6_D5 762**, **S6_D5 842** |
+| sub-357_task-3B | **S6_D5 762**, **S6_D5 842** |
+
+**Weak channels.** A channel would also be marked `bad` if it were, for at least half of the recording, zero or negative, constant, or below 1% of the typical light without a visible heartbeat. No channel meets this. S1_D2 and S4_D2 at 762 nm in sub-342_task-2B are below 1% of the typical light, but a heartbeat is visible, so they stay `good`. In 212 channels, more than half of the samples repeat the one before. Six of them are at the ceiling. Nearly all of the others are dim: the stored values move in steps of 1/65535, and in these channels one step is about as large as the usual variation within one second. This alone is no reason to mark them.
+
+**Heartbeat test.** A heartbeat is a peak in the spectrum, at the pulse frequency common to the channels (0.8 to 2 Hz, segments of 25 seconds), at least twice as high as its surroundings. The test did not work in sub-329_task-3B and sub-341_task-1B, where fewer than 80% of the channels with normal light show one; neither has a dark channel. In 80 more channels, no heartbeat is visible, but they get at least 1% of the typical light, so they are not marked. Number of channels by recording: sub-302_task-2B (1), sub-302_task-3B (1), sub-309_task-1B (1), sub-309_task-2B (1), sub-309_task-3B (1), sub-325_task-3B (3), sub-329_task-1B (2), sub-329_task-2B (5), sub-331_task-3B (3), sub-332_task-1B (1), sub-334_task-1B (5), sub-334_task-2B (3), sub-334_task-3B (5), sub-335_task-3B (1), sub-339_task-2B (2), sub-339_task-3B (2), sub-344_task-1B (5), sub-344_task-2B (4), sub-344_task-3B (3), sub-346_task-3B (2), sub-349_task-1B (7), sub-349_task-2B (1), sub-349_task-3B (1), sub-350_task-1B (5), sub-350_task-2B (4), sub-350_task-3B (4), sub-354_task-1B (2), sub-354_task-2B (2), sub-354_task-3B (2), sub-368_task-2B (1).
+
 ## Ethics
 
 From the study paper's Ethics statement:
